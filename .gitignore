@@ -1,0 +1,7 @@
+*.spec
+*.pyc
+
+venv/
+dist/
+build/
+cache/
