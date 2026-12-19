@@ -3,6 +3,20 @@
 
 __pycache__/
 venv/
+.venv/
 dist/
 build/
 cache/
+
+# Local data and scratch
+data/
+temp/
+json_files/
+
+# Tool output
+graphify-out/
+.claude/
+
+# Secrets
+.env
+.env.*
